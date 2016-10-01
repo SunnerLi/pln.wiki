@@ -21,6 +21,7 @@ Usage
 ```
 * trainAll.py - train the whole three model at one time    
 * test.py     - the evaluation code
+* parser.py   - show the dependency for the specific sentence
 ```
 <br\>
 <br\>
