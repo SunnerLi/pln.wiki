@@ -13,6 +13,8 @@ At first, I modify the shift and reduce transition. This is the first I try to m
 <br\>
 At Second part, The question request to add the additional features to enhence the LAS score. First, I try to detect and append the attribute tags which are shown in the external publication. However, I found the LAS score might not raise after the notification. Not the whole feature you add would improve the result. Afterward, I try to append the tags which the token really has. By the inspection, I get the higher score though.    
 <br\>
+The complexity of the Nivre algorithm is big O( n ). It is a big improvement rather than the CYK-like algorithm. On the contrary, Each word would be processed once. By the specification, this algorithm cannot deal with the non-projective problem.    
+<br\>
 <br\>
 Notice    
 ---------------------------    
