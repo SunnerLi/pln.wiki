@@ -18,7 +18,10 @@ The complexity of the Nivre algorithm is big O( n ). It is a big improvement rat
 <br\>
 Usage    
 ---------------------------    
+```
 * trainAll.py - train the whole three model at one time    
+* test.py     - the evaluation code
+```
 <br\>
 <br\>
 Notice    
