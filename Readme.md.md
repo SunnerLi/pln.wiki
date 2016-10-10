@@ -11,9 +11,9 @@ Usage
 ----------------------------    
 1. Revise the string you want to test
 2. Revise the grammar rule by function ```cnf.rule("S -> AB|BC")```    
-3. Run the program and you can see the result       
+3. Run the program and you can see the result
 <br\>
-<br\>
+<br\>    
 Grammar format
 ----------------------------  
 hi
