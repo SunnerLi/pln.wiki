@@ -16,7 +16,7 @@ Usage
 Grammar format    
 ----------------------------     
 The keyin grammar should follow the format:    
-<one_non_terminal_symbol><space>"->"<space><symbol>"|"<symbol>"|"<symbol>"|"<symbol>    
+(one_non_terminal_symbol)<space>"->"<space><symbol>"|"<symbol>"|"<symbol>"|"<symbol>    
 The following show some valid example:
 ```
 S -> AB|BC
