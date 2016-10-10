@@ -26,8 +26,8 @@ C -> AB|a
 ```
 On the other hands, the following are invalid example:
 ```
-S -> AB | BC
-S -> A B
-S ->A
-S->A
+S -> AB | BC    (There cannot insert space between '|' symbol)
+S -> A B        (You should use '|' symbol to seperate different symbols)
+S ->A           ('->' symbol should concatenate a space)
+S->A            (The single space should exist between left symbol and '->' symbol)
 ```
