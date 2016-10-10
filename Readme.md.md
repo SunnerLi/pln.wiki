@@ -31,3 +31,6 @@ S -> A B        (You should use '|' symbol to seperate different symbols)
 S ->A           ('->' symbol should concatenate a space)
 S->A            (The single space should exist between left symbol and '->' symbol)
 ```
+Notice:    
+1. There're only 2 space near the '->' symbol    
+2. Each right symbol split just by '|' symbol    
