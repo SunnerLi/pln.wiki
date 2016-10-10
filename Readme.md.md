@@ -24,6 +24,7 @@ A -> BA|a
 B -> CC|b
 C -> AB|a
 ```
+<br\>
 On the other hands, the following are invalid example:
 ```
 S -> AB | BC    (There cannot insert space between '|' symbol)
@@ -31,6 +32,7 @@ S -> A B        (You should use '|' symbol to seperate different symbols)
 S ->A           ('->' symbol should concatenate a space)
 S->A            (The single space should exist between left symbol and '->' symbol)
 ```
+<br\>
 Notice:    
 1. There're only 2 space near the '->' symbol    
 2. Each right symbol split just by '|' symbol    
