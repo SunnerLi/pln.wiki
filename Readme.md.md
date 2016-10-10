@@ -16,11 +16,18 @@ Usage
 Grammar format    
 ----------------------------     
 The keyin grammar should follow the format:    
-(one_non_terminal_symbol)<space>"->"<space><symbol>"|"<symbol>"|"<symbol>"|"<symbol>    
+(one_non_terminal_symbol)(space)"->"(space)(symbol)"|"(symbol)"|"(symbol)"|"(symbol)    
 The following show some valid example:
 ```
 S -> AB|BC
 A -> BA|a
 B -> CC|b
 C -> AB|a
+```
+On the other hands, the following are invalid example:
+```
+S -> AB | BC
+S -> A B
+S ->A
+S->A
 ```
