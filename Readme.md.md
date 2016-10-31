@@ -1,39 +1,26 @@
-# Simple CYK Testing
-### Test if it's CFG by Cocke–Younger–Kasami algorithm
+# Homework1
+### N-gram Model
 <br\>
 <br\>
 Abstract
 ----------------------------    
-In this code, I show a simple implementation of the cocke-younger-kasami algorithm. This algorithm use dymanic programming idea to solve the problem. By this program, it can determine if the input string corresponds the format of context-free grammar. The time complexity of CYK algorithm is O( n^3 ). 
+This assignment is much related to the N-gram model which we learned in the lecture 6. I show the front process with the vertibi algorithm.      
 <br\>
 <br\>
-Usage
+Result & Discussion    
 ----------------------------    
-1. Revise the string you want to test
-2. Revise the grammar rule by function ```cnf.rule("S -> AB|BC")```    
-3. Run the program and you can see the result    
-    
-Grammar format    
-----------------------------     
-The keyin grammar should follow the format:    
-(one_non_terminal_symbol)(space)"->"(space)(symbol)"|"(symbol)"|"(symbol)"|"(symbol)    
-The following show some valid example:
+I suffered from the function of the start symbol and the stop symbol. In the unigram model (N = 1), the order of the context isn't considered. As the result, we don't need to add the two symbol to construct the model. On the other hand, the bigram model (N = 2) would consider this relationship. To be notice, the trigram model (N = 3) should add **two** start symbol since we just consider one word in the front. For example, the sentence is ```I love you .``` Since we should consider one word at each time, so we would see the relation toward 'I'. Then the corresponding window is ```[start_symbol, start_symbol, I]```     
+<br\>
+<br\>
+Usage    
+---------------------------    
 ```
-S -> AB|BC
-A -> BA|a
-B -> CC|b
-C -> AB|a
+* trainAll.py - train the whole three model at one time    
+* test.py     - the evaluation code
+* parser.py   - show the dependency for the specific sentence
 ```
 <br\>
-On the other hands, the following are invalid example:
-```
-S -> AB | BC    (There cannot insert space between '|' symbol)
-S -> A B        (You should use '|' symbol to seperate different symbols)
-S ->A           ('->' symbol should concatenate a space)
-S->A            (The single space should exist between left symbol and '->' symbol)
-```
 <br\>
-Format Notice    
-----------------------------     
-1. There're only 2 space near the '->' symbol    
-2. Each right symbol split just by '|' symbol    
+Notice    
+---------------------------    
+If you're the student of the class, **DONT COPY THE CODE TO GET THE ACCEPTION TOWARD THE CLASS !!!** The purpose of this project is remain the code. Furthermore, it shows for the people who is interested but curious about the meaning of the question.     
