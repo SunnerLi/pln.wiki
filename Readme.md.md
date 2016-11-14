@@ -9,6 +9,8 @@ This program does a simple demo about vertibi algorithm. The part-of-speech (POS
 Notice
 -----------------------
 This program is just a simple demo. According to some reference, the probability would drop to 0 if the sentence is too long. As the result, we can take logarithm that can make the dropping situation disappear. In this implementation, I don't adopt the logarithm method.    
+<br/>
+<br/>
 Contain
 -----------------------
 ```
