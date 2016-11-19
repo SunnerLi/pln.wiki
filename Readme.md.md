@@ -1,20 +1,10 @@
-# Simple Viterbi Algorithm Demo    
+# Homework3    
+### Word Sense Disambiguity
 <br/>
 Abstract
 -----------------------
-This program does a simple demo about viterbi algorithm. The part-of-speech (POS) would form the transformation matrix. Second, each candidate word would have various POS. The algorithm would statistic the distribution of each POS of the word. Next, it would compute the transformation probability by sliding toward each training sentences. The viterbi algorithm take greedy method as strategy of the algorithm. It would remain the largest probability to the next concern of the probability.     
+In this assignment, we need to use machine learning technique to do the word sense disambiguity task. At the part A, we collect the words in the windows and regard them as the training data. Next, we format each window's words as the feature of each lexicon. Finally, we use linear SVM and K-nearest neighborhood algorithm to train the classifier. In part B, we try to improve the performance of the WSD system. In this implementation, I just remove the words which are neither alphabetic nor numeric.       
 <br/>
-Notice
------------------------
-This program is just a simple demo. According to some reference, the probability would drop to 0 if the sentence is too long. As the result, we can take logarithm that can make the dropping situation disappear. In this implementation, I don't adopt the logarithm method.    
-<br/>
-Contain
------------------------
-```
-* sentences.txt: the training sentences, there's one sentence in one line
-* tag.txt      : the corresponding tag toward the training sentences
-* main.py      : the main program
-```
 <br/>
 Modify
 -----------------------
