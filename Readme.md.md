@@ -31,6 +31,7 @@ Usage
 2. Run the code: ```python test.py```
 <br\>
 <br\>
+
 Notice    
 ---------------------------    
 If you're the student of the class, **DONT COPY THE CODE TO GET THE ACCEPTION TOWARD THE CLASS !!!** The purpose of this project is remain the code. Furthermore, it shows for the people who is interested but curious about the meaning of the question.     
