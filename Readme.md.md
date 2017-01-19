@@ -4,3 +4,7 @@
 <p align="center">
   <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-university-assets.s3.amazonaws.com/70/de505d47be7d3a063b51b6f856a6e2/New-Block-M-Stacked-Blue-295C_600x600.png?auto=format%2Ccompress&dpr=1&w=56px&h=56px&auto=format%2Ccompress&dpr=1&w=&h=" />
 </p> 
+
+Abstract
+---
+This is the project that contains the whole code and information about the course I learn from the coursera. The name of course is "Introduction to Natural Language Processing" which is launch by the university of michigan. The information includes the three homework and some relative code.     
