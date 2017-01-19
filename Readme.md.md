@@ -8,3 +8,7 @@
 Abstract
 ---
 This is the project that contains the whole code and information about the course I learn from the coursera. The name of course is "Introduction to Natural Language Processing" which is launch by the university of michigan. The information includes the three homework and some relative code.     
+
+Experience
+---
+After the class, I'm just very excited that I pass the course finally. Since the professor would teach a lot, I couldn't accept too much at the short time. But I really know the fundamental knowledge about NLP. e.g. CYK or Porter algorithm. If you give me a chance to rate for this class, I would give 2 score while the top is 5.     
